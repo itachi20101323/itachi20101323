@@ -1,4 +1,5 @@
-![Uploading Mikasa… (1).jpeg…]()
+<img width="735" height="414" alt="Mikasa… (1)" src="https://github.com/user-attachments/assets/f3515d1b-b38d-4b6a-a54d-eb1f704636a1" />
+
 
 <img width="1665" height="944" alt="Monochrome Astral Watcher" src="https://github.com/user-attachments/assets/577e104e-3d70-4de4-8fac-8afdab569396" />
 
